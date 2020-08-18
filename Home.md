@@ -7,7 +7,9 @@
 #### Blogs
 
 * [Learning Entity and Relation Embedding for Knowledge Graph Completion](https://learniiing.tistory.com/5)
-    : Knowledge Graph에 대한 핵심 모델 중 하나인 TransE, transH, transR을 비교한 논문
+    > Knowledge Graph에 대한 핵심 모델 중 하나인 TransE, transH, transR을 비교한 글
+* [Summary of Translate Model for Knowledge Graph Embedding](https://towardsdatascience.com/summary-of-translate-model-for-knowledge-graph-embedding-29042be64273)
+
 
 * [A gentle Introduction to Graph Embeddings](https://medium.com/towards-artificial-intelligence/a-gentle-introduction-to-graph-embeddings-c7b3d1db0fa8)
 * [Deep Learning on Graphs: Successes, Challenges, and next steps](https://towardsdatascience.com/deep-learning-on-graphs-successes-challenges-and-next-steps-7d9ec220ba8)
