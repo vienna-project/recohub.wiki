@@ -14,6 +14,7 @@
 
 #### github repositories
 
+* [sergibro/github-recommendations](https://github.com/sergibro/github-recommendations)
 * [facebookresearch/kbc](https://github.com/facebookresearch/kbc)
 * [facebookresearch/PyTorch-BigGraph](https://github.com/facebookresearch/PyTorch-BigGraph)
 * [DeepGraphLibrary](https://www.dgl.ai/)
