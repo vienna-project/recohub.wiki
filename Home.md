@@ -6,6 +6,7 @@
 
 #### Blogs
 
+##### Translation-Based model에 관련된 정리들
 * [Learning Entity and Relation Embedding for Knowledge Graph Completion](https://learniiing.tistory.com/5)
     > Knowledge Graph에 대한 핵심 모델 중 하나인 TransE, transH, transR을 비교한 글
 * [Summary of Translate Model for Knowledge Graph Embedding](https://towardsdatascience.com/summary-of-translate-model-for-knowledge-graph-embedding-29042be64273)
@@ -28,4 +29,5 @@
 
 #### Papers
 
+* [A Survey on Knowledge Graphs: Representation, Acquisition and Applications](https://arxiv.org/pdf/2002.00388.pdf)
 * [REV2: Fraudulent user Prediction in Rating Platforms](https://cs.stanford.edu/~srijan/pubs/rev2-wsdm18.pdf) : Graph 관계를 바탕으로 사기 행동을 판별
