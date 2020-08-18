@@ -14,3 +14,7 @@
 * [facebookresearch/kbc](https://github.com/facebookresearch/kbc)
 * [facebookresearch/PyTorch-BigGraph](https://github.com/facebookresearch/PyTorch-BigGraph)
 * [DeepGraphLibrary](https://www.dgl.ai/)
+
+#### Papers
+
+* [REV2: Fraudulent user Prediction in Rating Platforms](https://cs.stanford.edu/~srijan/pubs/rev2-wsdm18.pdf) : Graph 관계를 바탕으로 사기 행동을 판별
