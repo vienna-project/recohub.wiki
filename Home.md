@@ -19,6 +19,7 @@
 * [facebookresearch/PyTorch-BigGraph](https://github.com/facebookresearch/PyTorch-BigGraph)
 * [DeepGraphLibrary](https://www.dgl.ai/)
 * [phanein/DeepWalk](https://github.com/phanein/deepwalk)
+* [OpenKE - An Open-source Framework for Knowledge Embedding](http://139.129.163.161/home)
 
 #### Papers
 
