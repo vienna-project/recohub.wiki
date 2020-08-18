@@ -8,6 +8,8 @@
 
 * [A gentle Introduction to Graph Embeddings](https://medium.com/towards-artificial-intelligence/a-gentle-introduction-to-graph-embeddings-c7b3d1db0fa8)
 * [Deep Learning on Graphs: Successes, Challenges, and next steps](https://towardsdatascience.com/deep-learning-on-graphs-successes-challenges-and-next-steps-7d9ec220ba8)
+* [Translating Embeddings(TransE)](http://pyvandenbussche.info/2017/translating-embeddings-transe/)
+* [한글 자료 : random walks + Word2Vec](https://medium.com/@harry_41860/%EA%B7%B8%EB%9E%98%ED%94%84-%EC%9E%84%EB%B2%A0%EB%94%A9-%EC%9A%94%EC%95%BD-a0a34527bb3f)
 
 #### github repositories
 
