@@ -17,6 +17,7 @@
 * [facebookresearch/kbc](https://github.com/facebookresearch/kbc)
 * [facebookresearch/PyTorch-BigGraph](https://github.com/facebookresearch/PyTorch-BigGraph)
 * [DeepGraphLibrary](https://www.dgl.ai/)
+* [phanein/DeepWalk](https://github.com/phanein/deepwalk)
 
 #### Papers
 
