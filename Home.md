@@ -3,6 +3,9 @@
 #### Lectures
 
 * [CS224W : Machine Learning with Graphs](http://web.stanford.edu/class/cs224w/)
+* [NLP-Progress: Relation Prediction](http://nlpprogress.com/english/relation_prediction.html)
+    > Repository to track the progress in Natural Language Processing (NLP), 
+including the datasets and the current state-of-the-art for the most common NLP tasks.
 
 #### Blogs
 
