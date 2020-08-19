@@ -38,6 +38,8 @@ including the datasets and the current state-of-the-art for the most common NLP 
 * [DeepGraphLibrary](https://www.dgl.ai/)
 * [phanein/DeepWalk](https://github.com/phanein/deepwalk)
 * [OpenKE - An Open-source Framework for Knowledge Embedding](http://139.129.163.161/home)
+* [ZichaoHuang/TransE](https://github.com/ZichaoHuang/TransE)
+
 
 #### Papers
 
