@@ -9,7 +9,7 @@ including the datasets and the current state-of-the-art for the most common NLP 
 
 #### Blogs
 
-
+* [Knowledge Graph: The Perfect Complement to Machine Learning](https://towardsdatascience.com/knowledge-graph-bb78055a7884)
 * [A gentle Introduction to Graph Embeddings](https://medium.com/towards-artificial-intelligence/a-gentle-introduction-to-graph-embeddings-c7b3d1db0fa8)
 * [Deep Learning on Graphs: Successes, Challenges, and next steps](https://towardsdatascience.com/deep-learning-on-graphs-successes-challenges-and-next-steps-7d9ec220ba8)
 
