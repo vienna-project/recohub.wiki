@@ -21,5 +21,5 @@
 
 * [기업 통합 패턴(Enterprise Integration Patterns) 강의](https://www.slideshare.net/barunmo/20141021-40528971)
 * [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo)
-* [](https://github.com/umermansoor/microservices)
-https://github.com/vmudigal/microservices-sample
+* [umermansoor/microservices](https://github.com/umermansoor/microservices)
+* [vmudigal/microservices-sample](https://github.com/vmudigal/microservices-sample)
