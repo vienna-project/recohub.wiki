@@ -1,6 +1,6 @@
 ### 왜 직접 구현하였는가
 
-Knowledge Embedding에 대한 구현체는 깃헙에 부족했습니다. 크게 [Pytorch-biggraph](https://github.com/facebookresearch/PyTorch-BigGraph)와 [openKE](https://github.com/thunlp/OpenKE)이 있었습니다. Pytorch-biggraph의 경우에는 분산 처리에 특화된 구현체로, 오히려 작은 Graph을 학습시킬때에는 성능이 저하될 우려가 있다고 밝혀져 있습니다. 또한 API가 매우 불편하게 되어 있다는 점에서 매력도가 떨여졌습니다. openKE는 Tensorflow로 구현되어 있지만, 데이터 샘플링하는 부분을 C++로 구현했습니다. 이는 코드의 유지보수를 어렵게 하기 때문에 매력적이지 않았습니다. 기존 리파짓토리의 구현체를 이용하는 대신, 직접 모형을 구현하기로 하였습니다.
+Knowledge Embedding에 대한 구현체는 깃헙에 부족했습니다. 크게 [Pytorch-biggraph](https://github.com/facebookresearch/PyTorch-BigGraph)와 [openKE](https://github.com/thunlp/OpenKE)이 있었습니다. Pytorch-biggraph의 경우에는 분산 처리에 특화된 구현체로, 오히려 작은 Graph을 학습시킬때에는 성능이 저하될 우려가 있다고 밝혀져 있습니다. 또한 API가 매우 불편하게 되어 있다는 점에서 매력도가 떨어졌습니다. openKE는 Tensorflow로 구현되어 있지만, 데이터 샘플링하는 부분을 C++로 구현했습니다. 이는 코드의 유지보수를 어렵게 하기 때문에 매력적이지 않았습니다. 기존 리파짓토리의 구현체를 이용하는 대신, 직접 모형을 구현하기로 하였습니다.
 여러 머신러닝/ 딥러닝 논문과 같이, 놓치면 학습이 잘 되지 않는 세부적인 구현 이슈들이 존재하였습니다. 이를 간략히 정리해보고자 합니다.
 
 ### 이슈 정리
@@ -27,4 +27,8 @@ complEx 모델에서 중요한 HyperParameter 중 하나는 Negative Sample의 �
 ##### 4. 필수적인 Adagrad
 
 Matrix Factorization, Knowledge Embedding에서 사용되는 Optimizer로 Adagrad가 가장 애용됩니다. 영상에서 주로 쓰이는 Adam은 해당 모델에서는 여기서는 되려 나쁜 효과를 초래합니다. Knowledge Embedding의 Embedding Weight들의 학습 빈도는 데이터의 분포에 따릅니다. 보통 데이터에는 파레토 법칙처럼 몇가지 케이스가 전체 데이터셋을 차지하고 있습니다. 이 때문에 불균형하게 학습되는 Embedding Weight들은 특정 가중치만 학습할 수 있게 됩니다. 이 때문에 Adaptive Learning의 방식으로 학습하는 Adagrad는 자주 등장한 embedding weight는 적게 학습시키고, 적게 등장한 embedding weight는 많이 학습시키는 방식을 취하게 됩니다. 
+
+##### 5. 정규화
+
+Matrix Factorization과 달리, Tensor Factorization은 Nuclear 3-Norm을 이용합니다. 각 임베딩 벡터의 세제곱 합을 줄이는 방향으로 정규화를 합니다. 이 때 중요한 것중 하나는 전체 임베딩 벡터가 아닌, **현재 샘플링된 triplets**에 대한 임베딩 벡터만 학습에 이용해야 합니다. 임베딩 벡터의 출현빈도가 매우 극단적이기 때문에, 전체 임베딩 벡터로 해버리면, 등장이 적었던 임베딩 벡터들은 거의 0으로 수렴해버리는 문제가 발생합니다. 그러기 때문에, 현재 샘플링된 triplets만 학습에 참여하도록 손실함수를 구현해야 합니다. 
 
