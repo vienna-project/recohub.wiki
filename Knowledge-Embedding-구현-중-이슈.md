@@ -1,3 +1,9 @@
+### 구현체
+
+* [vienna-project/graphembedding](https://github.com/vienna-project/graphembedding)
+
+Github에 종속되어 있는 Knowledge Embedding Model이 아닌, 어떤 형태의 Knowledge Graph라도 학습가능하도록 만들었습니다. 코드의 단순함, 사용의 편리성에 초점을 맞추어 설계했습니다.
+
 ### 왜 직접 구현하였는가
 
 Knowledge Embedding에 대한 구현체는 깃헙에 부족했습니다. 크게 [Pytorch-biggraph](https://github.com/facebookresearch/PyTorch-BigGraph)와 [openKE](https://github.com/thunlp/OpenKE)이 있었습니다. Pytorch-biggraph의 경우에는 분산 처리에 특화된 구현체로, 오히려 작은 Graph을 학습시킬때에는 성능이 저하될 우려가 있다고 밝혀져 있습니다. 또한 API가 매우 불편하게 되어 있다는 점에서 매력도가 떨어졌습니다. openKE는 Tensorflow로 구현되어 있지만, 데이터 샘플링하는 부분을 C++로 구현했습니다. 이는 코드의 유지보수를 어렵게 하기 때문에 매력적이지 않았습니다. 기존 리파짓토리의 구현체를 이용하는 대신, 직접 모형을 구현하기로 하였습니다.
